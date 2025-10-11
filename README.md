@@ -5,7 +5,7 @@ Welcome to my repository of guides\! Here you'll find comprehensive references f
 -----
 
 ## 📜 Table of Contents
-  * [**🐧 Linux Command Guide**](https://www.google.com/search?q=linux.md)
+  * [**🐧 Linux Command Guide**](linux.md)
 
       * A complete reference for Linux commands, from basic commands to advanced combinations and tricks.
 
@@ -13,7 +13,7 @@ Welcome to my repository of guides\! Here you'll find comprehensive references f
 
       * A complete reference for Git commands, from basic to advanced.
 
-  * [**🤖 ROS 2 Command Guide**](https://www.google.com/search?q=ros.md)
+  * [**🤖 ROS 2 Command Guide**](ros.md)
 
       * A comprehensive guide to creating and managing ROS 2 workspaces, packages, nodes, and more using Python and C++.
 
