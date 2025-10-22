@@ -17,5 +17,8 @@ Welcome to my repository of guides\! Here you'll find comprehensive references f
 
       * A comprehensive guide to creating and managing ROS 2 workspaces, packages, nodes, and more using Python and C++.
 
+  * [**🤖 Docker Command Guide**](ros.md)
 
+      * A complete Docker command reference for managing containers and images, and progressing to Dockerfiles and advanced workflows.  
+      
 -----
