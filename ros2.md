@@ -417,3 +417,9 @@ This guide provides a comprehensive overview to get you started with ROS 2 using
   * **Launch Files:** Launch files in ROS 2 are typically written in Python and are more powerful and flexible than the XML-based launch files in ROS 1. They allow for complex logic, command-line arguments, and the ability to compose multiple nodes.
   * **Intra-Process Communication:** ROS 2 supports intra-process communication, which allows nodes within the same process to communicate with each other without going through the DDS middleware. This significantly reduces latency and improves performance.
   * **ament build system:** ROS 2 uses `ament` as its build system, which is a meta-build system based on CMake. It is a successor to ROS 1's `catkin` and is designed to be more modular and flexible, supporting various build types.
+
+  -----
+
+✍ **Author:** Gabiel Rocha de Souza
+📅 **Last update:** 2026
+🔗 **License:** Free to use and distribute

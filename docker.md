@@ -131,3 +131,8 @@ docker run -v ./my-app:/app my-image    # Mount local folder 'my-app' to '/app' 
 docker system prune                     # Remove stopped containers and dangling images
 docker image prune -a                   # Remove all unused images
 ```
+-----
+
+✍ **Author:** Gabiel Rocha de Souza
+📅 **Last update:** 2026
+🔗 **License:** Free to use and distribute

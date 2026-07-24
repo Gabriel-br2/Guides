@@ -196,5 +196,5 @@ git commit                            # Completes the merge
 -----
 
 ✍ **Author:** Gabiel Rocha de Souza
-📅 **Last update:** 2025
+📅 **Last update:** 2026
 🔗 **License:** Free to use and distribute
